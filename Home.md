@@ -1,2 +1,2 @@
 Welcome to the scStateDynamics wiki!
-![Figure 1](https://github.com/wguo-research/scStateDynamics/assets/54011517/1f2ede5d-3adf-4e7f-9734-40d99e13a5de)
+![Figure 1](https://github.com/wguo-research/scStateDynamics/assets/54011517/9e47d438-2a22-42a8-9554-de401facce3c)
